@@ -8,22 +8,21 @@ docker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
 
 eno1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 192.168.31.29  netmask 255.255.255.0  broadcast 192.168.31.255
-        inet6 2409:40d7:47:8a30:393c:95a7:87d8:8e77  prefixlen 64  scopeid 0x0<global>
         inet6 2409:40d7:47:8a30:5d8b:b85d:639d:676d  prefixlen 64  scopeid 0x0<global>
         inet6 fe80::eb8b:65b2:1d29:8fcc  prefixlen 64  scopeid 0x20<link>
         ether 22:a5:54:07:68:a8  txqueuelen 1000  (Ethernet)
-        RX packets 13987013  bytes 6966295851 (6.9 GB)
+        RX packets 15934400  bytes 7920344513 (7.9 GB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 8831755  bytes 1666156626 (1.6 GB)
+        TX packets 10194842  bytes 2018637373 (2.0 GB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         inet 127.0.0.1  netmask 255.0.0.0
         inet6 ::1  prefixlen 128  scopeid 0x10<host>
         loop  txqueuelen 1000  (Local Loopback)
-        RX packets 147883  bytes 62002973 (62.0 MB)
+        RX packets 181208  bytes 75682639 (75.6 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 147883  bytes 62002973 (62.0 MB)
+        TX packets 181208  bytes 75682639 (75.6 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 tailscale0: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1280
@@ -31,9 +30,9 @@ tailscale0: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1280
         inet6 fd7a:115c:a1e0::601:54cc  prefixlen 128  scopeid 0x0<global>
         inet6 fe80::458b:91e9:1e3:2f1a  prefixlen 64  scopeid 0x20<link>
         unspec 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  txqueuelen 500  (UNSPEC)
-        RX packets 87396  bytes 38339177 (38.3 MB)
+        RX packets 255757  bytes 156712385 (156.7 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 109388  bytes 48280760 (48.2 MB)
+        TX packets 258260  bytes 175355237 (175.3 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 wlo1: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
