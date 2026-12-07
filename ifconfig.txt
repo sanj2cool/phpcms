@@ -14,18 +14,18 @@ eno1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet6 2409:40d7:47:3c:fb7a:841d:6946:b13d  prefixlen 64  scopeid 0x0<global>
         inet6 2409:40d7:47:3c:4f65:d933:6fd:3c5a  prefixlen 64  scopeid 0x0<global>
         ether 22:a5:54:07:68:a8  txqueuelen 1000  (Ethernet)
-        RX packets 17387683  bytes 8627046971 (8.6 GB)
+        RX packets 17709694  bytes 8714241718 (8.7 GB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 11207256  bytes 2255911210 (2.2 GB)
+        TX packets 11450931  bytes 2302536009 (2.3 GB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         inet 127.0.0.1  netmask 255.0.0.0
         inet6 ::1  prefixlen 128  scopeid 0x10<host>
         loop  txqueuelen 1000  (Local Loopback)
-        RX packets 209848  bytes 88847901 (88.8 MB)
+        RX packets 214556  bytes 90732483 (90.7 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 209848  bytes 88847901 (88.8 MB)
+        TX packets 214556  bytes 90732483 (90.7 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 tailscale0: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1280
@@ -33,21 +33,19 @@ tailscale0: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1280
         inet6 fd7a:115c:a1e0::601:54cc  prefixlen 128  scopeid 0x0<global>
         inet6 fe80::458b:91e9:1e3:2f1a  prefixlen 64  scopeid 0x20<link>
         unspec 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  txqueuelen 500  (UNSPEC)
-        RX packets 324212  bytes 175185266 (175.1 MB)
+        RX packets 335435  bytes 179173199 (179.1 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 337362  bytes 224426745 (224.4 MB)
+        TX packets 356394  bytes 227035561 (227.0 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 wlo1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 192.168.31.178  netmask 255.255.255.0  broadcast 192.168.31.255
-        inet6 2409:40d7:47:3c:23c:f19:258a:537  prefixlen 64  scopeid 0x0<global>
-        inet6 2409:40d7:47:3c:f9c3:4c91:3edc:a4d5  prefixlen 64  scopeid 0x0<global>
-        inet6 fe80::63ed:7929:120f:474d  prefixlen 64  scopeid 0x20<link>
-        inet6 2409:40d7:47:3c:8:e2f8:9eeb:2e50  prefixlen 64  scopeid 0x0<global>
-        inet6 2409:40d7:47:3c:2a7f:6ed5:6f66:98b4  prefixlen 64  scopeid 0x0<global>
+        inet6 fe80::df59:b0e2:f78f:6bf8  prefixlen 64  scopeid 0x20<link>
+        inet6 2409:40d7:47:3c:31d3:4f7d:7127:1e  prefixlen 64  scopeid 0x0<global>
+        inet6 2409:40d7:47:3c:f78:5f7b:47f2:3943  prefixlen 64  scopeid 0x0<global>
         ether 48:5a:b6:2b:7a:39  txqueuelen 1000  (Ethernet)
-        RX packets 1857928  bytes 364945468 (364.9 MB)
+        RX packets 1947777  bytes 383698645 (383.6 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 1077454  bytes 237114400 (237.1 MB)
+        TX packets 1124907  bytes 253388613 (253.3 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
