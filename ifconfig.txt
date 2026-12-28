@@ -8,7 +8,6 @@ docker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
 
 eno1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 192.168.31.29  netmask 255.255.255.0  broadcast 192.168.31.255
-        inet6 2409:40d7:47:3c:f4bd:8043:8d6:32b0  prefixlen 64  scopeid 0x0<global>
         inet6 2409:40d7:47:3c:6db1:badc:2589:aac5  prefixlen 64  scopeid 0x0<global>
         inet6 2409:40d7:47:3c:e278:5a11:df6e:e4cb  prefixlen 64  scopeid 0x0<global>
         inet6 2409:40d7:47:3c:34e4:c70:175c:61f6  prefixlen 64  scopeid 0x0<global>
@@ -19,18 +18,18 @@ eno1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet6 2409:40d7:47:3c:ea40:1c97:40d0:a54a  prefixlen 64  scopeid 0x0<global>
         inet6 2409:40d7:47:3c:a81c:28f8:4893:9d2  prefixlen 64  scopeid 0x0<global>
         ether 22:a5:54:07:68:a8  txqueuelen 1000  (Ethernet)
-        RX packets 2730984  bytes 905147030 (905.1 MB)
+        RX packets 2739659  bytes 906701658 (906.7 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 1430209  bytes 181153675 (181.1 MB)
+        TX packets 1436675  bytes 182053682 (182.0 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         inet 127.0.0.1  netmask 255.0.0.0
         inet6 ::1  prefixlen 128  scopeid 0x10<host>
         loop  txqueuelen 1000  (Local Loopback)
-        RX packets 424  bytes 36808 (36.8 KB)
+        RX packets 425  bytes 36881 (36.8 KB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 424  bytes 36808 (36.8 KB)
+        TX packets 425  bytes 36881 (36.8 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 tailscale0: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1280
@@ -38,12 +37,12 @@ tailscale0: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1280
         inet6 fe80::425:ded9:e2aa:3c30  prefixlen 64  scopeid 0x20<link>
         inet6 fd7a:115c:a1e0::601:54cc  prefixlen 128  scopeid 0x0<global>
         unspec 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  txqueuelen 500  (UNSPEC)
-        RX packets 71732  bytes 25517839 (25.5 MB)
+        RX packets 72075  bytes 25640064 (25.6 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 97827  bytes 6956586 (6.9 MB)
+        TX packets 98297  bytes 6989978 (6.9 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
-wlo1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+wlo1: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
         inet 192.168.31.178  netmask 255.255.255.0  broadcast 192.168.31.255
         inet6 2409:40d7:47:3c:a782:e4e2:37b3:cbdd  prefixlen 64  scopeid 0x0<global>
         inet6 2409:40d7:47:3c:95eb:55f3:ce14:d2b3  prefixlen 64  scopeid 0x0<global>
@@ -55,8 +54,8 @@ wlo1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet6 2409:40d7:47:3c:59b9:373f:2b16:1892  prefixlen 64  scopeid 0x0<global>
         inet6 fe80::df59:b0e2:f78f:6bf8  prefixlen 64  scopeid 0x20<link>
         ether 48:5a:b6:2b:7a:39  txqueuelen 1000  (Ethernet)
-        RX packets 438313  bytes 72088473 (72.0 MB)
+        RX packets 440531  bytes 72444054 (72.4 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 251910  bytes 40009020 (40.0 MB)
+        TX packets 253128  bytes 40224398 (40.2 MB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
